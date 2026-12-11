@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pathmasindhuja | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #f8fafc;
+    line-height: 1.8;
+}
+
+header {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    padding: 70px 20px;
+    text-align: center;
+    border-bottom: 1px solid #334155;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 1.1rem;
+}
+
+.college-tag {
+    display: inline-block;
+    background: #1e293b;
+    color: #38bdf8;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin-top: 20px;
+    border: 1px solid #334155;
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+h2 {
+    color: #38bdf8;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #1e293b;
+    padding-bottom: 10px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #e2e8f0;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #94a3b8;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 15px;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    color: #e2e8f0;
+}
+
+.social-btn {
+    display: inline-block;
+    color: #38bdf8;
+    border: 1px solid #38bdf8;
+    padding: 8px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 10px 5px 0 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #1e293b;
+    color: #94a3b8;
+    margin-top: 50px;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hi, I'm Pathmasindhuja</h1>
+    <p>Electronics and Communication Engineering Student</p>
+
+    <div class="college-tag">
+        ECE Student | Tamil Nadu, India
+    </div>
+
+    <br>
+    <a href="#contact" class="btn">Contact Me</a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am Pathmasindhuja, an Electronics and Communication
+        Engineering student. I am interested in electronics,
+        embedded systems, sensors and emerging technologies.
+        I enjoy learning new technologies and developing
+        practical projects to solve real-world problems.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="card">
+        <h3>Arduino Based Radar System</h3>
+        <p>
+            Developed an Arduino-based radar system using
+            an ultrasonic sensor and servo motor to detect
+            nearby objects and monitor their distance.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Smart Home Automation</h3>
+        <p>
+            A smart home project designed to control
+            electrical devices using sensors and
+            microcontroller technology.
+        </p>
+    </div>
+</section>
+
+<section id="interests">
+    <h2>Areas of Interest</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Embedded Systems</h3>
+            <p>Interested in microcontrollers and hardware development.</p>
+        </div>
+
+        <div class="card">
+            <h3>Internet of Things (IoT)</h3>
+            <p>Learning about smart devices and sensor-based systems.</p>
+        </div>
+
+        <div class="card">
+            <h3>Artificial Intelligence</h3>
+            <p>Exploring emerging technologies and intelligent systems.</p>
+        </div>
+    </div>
+</section>
+
+<section id="certifications">
+    <h2>Certifications</h2>
+    <div class="card">
+        <h3>Technical Learning</h3>
+        <p>Interested in learning new technologies and improving technical skills.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="card contact-info">
+        <p><strong>Name:</strong> Pathmasindhuja</p>
+        <p><strong>Department:</strong> Electronics and Communication Engineering</p>
+        <p><strong>Location:</strong> Tamil Nadu, India</p>
+        <p><strong>Email:</strong> ksindhuja699@gmail.com</p>
+
+        <a href="mailto:ksindhuja699@gmail.com" class="social-btn">
+            Email Me
+        </a>
+
+        <a href="https://github.com/ksindhuja699-gif" class="social-btn" target="_blank">
+            GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/sindhuja-k-a31796455" class="social-btn" target="_blank">
+            LinkedIn
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Pathmasindhuja | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
